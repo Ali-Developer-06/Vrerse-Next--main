@@ -1,0 +1,145 @@
+[{
+  "version": "1.0",
+  "image": {
+    "name": "/var/www/new-toc/public/uploads/iconV_1768294214.png",
+    "format": "json",
+    "formatDescription": "The image format and characteristics",
+    "mimeType": "application/json",
+    "class": "DirectClass",
+    "geometry": {
+      "width": 2577,
+      "height": 1780,
+      "x": 0,
+      "y": 0
+    },
+    "resolution": {
+      "x": 118.11,
+      "y": 118.11
+    },
+    "printSize": {
+      "x": 21.8186,
+      "y": 15.0707
+    },
+    "units": "PixelsPerCentimeter",
+    "type": "Bilevel",
+    "endianness": "Undefined",
+    "colorspace": "sRGB",
+    "depth": 8,
+    "baseDepth": 8,
+    "channelDepth": {
+      "alpha": 8,
+      "red": 1,
+      "green": 1,
+      "blue": 1
+    },
+    "pixels": 4587060,
+    "imageStatistics": {
+      "all": {
+        "min": 0,
+        "max": 255,
+        "mean": 204.474,
+        "standardDeviation": 1e-12,
+        "kurtosis": 0.294731,
+        "skewness": -1.51459,
+        "entropy": 0.046911
+      }
+    },
+    "channelStatistics": {
+      "alpha": {
+        "min": 255,
+        "max": 0,
+        "mean": 202.105,
+        "standardDeviation": 103.27,
+        "kurtosis": 0.0854831,
+        "skewness": 1.44313,
+        "entropy": 0.187644
+      },
+      "red": {
+        "min": 255,
+        "max": 255,
+        "mean": 255,
+        "standardDeviation": 1e-12,
+        "kurtosis": -8.33792e+57,
+        "skewness": 8.23626e+40,
+        "entropy": 0
+      },
+      "green": {
+        "min": 255,
+        "max": 255,
+        "mean": 255,
+        "standardDeviation": 1e-12,
+        "kurtosis": -8.33792e+57,
+        "skewness": 8.23626e+40,
+        "entropy": 0
+      },
+      "blue": {
+        "min": 255,
+        "max": 255,
+        "mean": 255,
+        "standardDeviation": 1e-12,
+        "kurtosis": -8.33792e+57,
+        "skewness": 8.23626e+40,
+        "entropy": 0
+      }
+    },
+    "alpha": "#FFFFFF00",
+    "renderingIntent": "Perceptual",
+    "gamma": 0.454545,
+    "chromaticity": {
+      "redPrimary": {
+        "x": 0.64,
+        "y": 0.33
+      },
+      "greenPrimary": {
+        "x": 0.3,
+        "y": 0.6
+      },
+      "bluePrimary": {
+        "x": 0.15,
+        "y": 0.06
+      },
+      "whitePrimary": {
+        "x": 0.3127,
+        "y": 0.329
+      }
+    },
+    "backgroundColor": "#FFFFFFFF",
+    "borderColor": "#DFDFDFFF",
+    "matteColor": "#BDBDBDFF",
+    "transparentColor": "#00000000",
+    "interlace": "None",
+    "intensity": "Undefined",
+    "compose": "Over",
+    "pageGeometry": {
+      "width": 2577,
+      "height": 1780,
+      "x": 0,
+      "y": 0
+    },
+    "dispose": "Undefined",
+    "iterations": 0,
+    "compression": "Zip",
+    "orientation": "Undefined",
+    "properties": {
+      "date:create": "2026-01-13T08:50:14+00:00",
+      "date:modify": "2026-01-13T08:50:14+00:00",
+      "png:IHDR.bit-depth-orig": "8",
+      "png:IHDR.bit_depth": "8",
+      "png:IHDR.color-type-orig": "6",
+      "png:IHDR.color_type": "6 (RGBA)",
+      "png:IHDR.interlace_method": "0 (Not interlaced)",
+      "png:IHDR.width,height": "2577, 1780",
+      "png:pHYs": "x_res=11811, y_res=11811, units=1",
+      "png:sRGB": "intent=0 (Perceptual Intent)",
+      "signature": "24f75d473587c13a53bb5815044e5f2340cc672da82549a9d6f2d4f5c2dc9482"
+    },
+    "tainted": false,
+    "filesize": "60257B",
+    "numberPixels": "4587060",
+    "pixelsPerSecond": "43.6967GB",
+    "userTime": "0.000u",
+    "elapsedTime": "0:01.000",
+    "version": "ImageMagick 6.9.11-60 Q16 x86_64 2021-01-25 https://imagemagick.org"
+  }
+}
+]
