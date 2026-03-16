@@ -21,11 +21,8 @@ import {
   Lightbulb,
   ChevronDown,
   ChevronUp,
-  Linkedin,
-  Twitter,
-  Instagram,
-  Facebook
 } from "lucide-react";
+import { FaXTwitter, FaFacebook, FaLinkedinIn, FaInstagram } from "react-icons/fa6";
 import CustomCursor from "@/Components/CustomCursor";
 
 // ========== FAQ ITEM COMPONENT ==========
@@ -94,7 +91,6 @@ export default function ContactPage() {
 
   const services = [
     "Web Development",
-    "Mobile App Development",
     "UI/UX Design",
     "Digital Marketing",
     "SEO Optimization",
@@ -104,11 +100,10 @@ export default function ContactPage() {
   ];
 
   const budgets = [
-    "Less than $5,000",
-    "$5,000 - $15,000",
-    "$15,000 - $30,000",
-    "$30,000 - $50,000",
-    "$50,000+",
+    "Less than $1,000",
+    "$1,000 - $3,000",
+    "$3,000 - $5,000",
+    "$5,000 - $10,000",
     "Not sure yet"
   ];
 
@@ -116,21 +111,21 @@ export default function ContactPage() {
     {
       icon: MapPin,
       title: "Our Office",
-      details: ["Faisalabad, Pakistan", "Remote Worldwide"],
+      details: ["Lahore, Pakistan", "Remote Worldwide"],
       color: "#3B82F6",
       description: "Visit us after contact"
     },
     {
       icon: Mail,
       title: "Email Us",
-      details: ["team@versenext.com", "mail@versenext.com"],
+      details: ["mail@versenext.com", "versenextoffical@gmail.com"],
       color: "#F59E0B",
       description: "We respond within 24 hours"
     },
     {
       icon: Phone,
       title: "Call Us",
-      details: ["+92 3484918543", "+92 3211417347"],
+      details: ["+92 3170142101", "+92 3211417347"],
       color: "#0F172A",
       description: "24/7 customer support"
     },
@@ -277,7 +272,7 @@ const handleSubmit = async (e) => {
                 { value: "24h", label: "Response Time", icon: Zap, color: "#3B82F6" },
                 { value: "100%", label: "Confidential", icon: Shield, color: "#F59E0B" },
                 { value: "Free", label: "Consultation", icon: Lightbulb, color: "#0F172A" },
-                { value: "12+", label: "Experts Ready", icon: Users, color: "#3B82F6" },
+                { value: "6+", label: "Experts Ready", icon: Users, color: "#3B82F6" },
               ].map((stat, idx) => {
                 const Icon = stat.icon;
                 return (
@@ -369,14 +364,16 @@ const handleSubmit = async (e) => {
                   </div>
                   
                   <div className="space-y-3 sm:space-y-4">
-                    <a
-                      href="mailto:support@versenext.com"
+                  <a 
+                      href="https://mail.google.com/mail/?view=cm&to=versenextoffical@gmail.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="block w-full px-4 sm:px-6 py-2.5 sm:py-3 bg-white text-[#0F172A] font-semibold rounded-lg hover:bg-gray-100 transition-colors text-center text-sm sm:text-base"
                     >
                       Email Support
                     </a>
                     <a
-                      href="tel:+923001234567"
+                      href="tel:+923170142101"
                       className="block w-full px-4 sm:px-6 py-2.5 sm:py-3 bg-transparent border border-white sm:border-2 text-white font-semibold rounded-lg hover:bg-white/10 transition-colors text-center text-sm sm:text-base"
                     >
                       Emergency Call
@@ -465,7 +462,7 @@ const handleSubmit = async (e) => {
                               value={formData.phone}
                               onChange={handleChange}
                               className="w-full px-3 sm:px-4 py-2.5 sm:py-3.5 rounded-lg sm:rounded-xl border border-gray-300 focus:border-[#3B82F6] focus:ring-2 focus:ring-[#3B82F6]/20 outline-none transition-all bg-white text-sm sm:text-base"
-                              placeholder="+92 300 1234567"
+                              placeholder="+1 123 456 7890,"
                             />
                           </div>
                           
@@ -573,14 +570,6 @@ const handleSubmit = async (e) => {
                                 </>
                               )}
                             </button>
-                            
-                            <button
-                              type="button"
-                              className="px-4 sm:px-6 py-2.5 sm:py-3 bg-white text-[#0F172A] font-semibold rounded-lg sm:rounded-xl border border-gray-300 sm:border-2 hover:border-[#0F172A] transition-colors flex items-center justify-center text-sm sm:text-base"
-                            >
-                              <Calendar className="w-4 h-4 sm:w-5 sm:h-5 mr-2 sm:mr-3" />
-                              Schedule Call
-                            </button>
                           </div>
                         </div>
                       </div>
@@ -626,14 +615,6 @@ const handleSubmit = async (e) => {
                 />
               ))}
             </div>
-
-            <div className="text-center mt-8 sm:mt-12">
-              <button className="px-4 sm:px-6 py-2 sm:py-3 bg-white text-[#0F172A] font-semibold rounded-lg border border-gray-200 sm:border-2 hover:border-[#0F172A] transition-colors inline-flex items-center gap-2 text-sm sm:text-base">
-                <FileText className="w-4 h-4 sm:w-5 sm:h-5" />
-                View All FAQs
-                <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
-              </button>
-            </div>
           </motion.div>
         </div>
       </section>
@@ -662,16 +643,17 @@ const handleSubmit = async (e) => {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                     {[
-                      { icon: Linkedin, label: "LinkedIn", color: "#0077B5", followers: "5K+" },
-                      { icon: Twitter, label: "Twitter", color: "#1DA1F2", followers: "8K+" },
-                      { icon: Instagram, label: "Instagram", color: "#E4405F", followers: "12K+" },
-                      { icon: Facebook, label: "Facebook", color: "#1877F2", followers: "15K+" },
+                      { icon: FaLinkedinIn , label: "LinkedIn", color: "#0077B5", followers: "5K+", href: "https://www.linkedin.com/company/verse-next" },
+                      { icon: FaXTwitter , label: "X", color: "#000000", followers: "8K+" },
+                      { icon: FaInstagram , label: "Instagram", color: "#E4405F", followers: "12K+", href: "https://www.instagram.com/versenextoffical" },
+                      { icon: FaFacebook , label: "Facebook", color: "#1877F2", followers: "15K+", href: "https://web.facebook.com/profile.php?id=61582336956912"},
                     ].map((social, idx) => {
                       const Icon = social.icon;
                       return (
                         <a
                           key={idx}
-                          href="#"
+                          href={social.href}
+                          target="_blank"
                           className="bg-white/10 hover:bg-white/20 rounded-lg sm:rounded-xl p-3 sm:p-4 md:p-5 transition-all duration-300 group"
                         >
                           <div className="flex items-center gap-3 sm:gap-4">
@@ -680,7 +662,7 @@ const handleSubmit = async (e) => {
                             </div>
                             <div className="flex-1">
                               <div className="text-white font-semibold text-sm sm:text-base">{social.label}</div>
-                              <div className="text-gray-400 text-xs sm:text-sm">{social.followers} followers</div>
+                              {/* <div className="text-gray-400 text-xs sm:text-sm">{social.followers} followers</div> */}
                             </div>
                             <ArrowRight className="text-white w-3 h-3 sm:w-4 sm:h-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all" />
                           </div>

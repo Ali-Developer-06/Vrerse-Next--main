@@ -168,9 +168,9 @@ export default function AboutPage() {
     {
       id: 1,
       name: "Waqar Ashraf",
-      position: "CEO & Founder",
-      bio: "Expert in digital transformation and business strategy",
-      expertise: ["AWS", "Backend Developer", "Server Management"],
+      position: "Backend Developer",
+      bio: "Server-side expert focused on building robust APIs, cloud infrastructure, and scalable backend systems.",
+      expertise: ["PHP / Larevel", "AWS & Cloud", "REST APIs", "Database Design", "Server Management"],
       experience: "3 Years",
       projects: 5,
       color: "#3B82F6"
@@ -178,51 +178,51 @@ export default function AboutPage() {
     {
       id: 2,
       name: "Chaudhary Qaisar",
-      position: "CTO",
-      bio: "Expert in scalable architectures and emerging technologies",
-      expertise: ["Frontend Developer", "Business Analyst", "AI"],
+      position: "Frontend + Business Analyst",
+      bio: "Bridges technical development and business goals — builds polished UIs while analyzing and optimizing business processes.",
+      expertise: ["React / Next.js", "UI/UX Design", "Requirements Gathering", "Business Analysis"],
       experience: "4+ Years",
       projects: 20,
       color: "#F59E0B"
     },
     {
       id: 3,
-      name: "David Park",
-      position: "Creative Director",
-      bio: "Award-winning designer with focus on user-centered design",
-      expertise: ["UI/UX", "Branding", "Product Design"],
-      experience: "8 Years",
-      projects: 95,
+      name: "Anser Ali",
+      position: "SEO Specialist",
+      bio: "Drives organic traffic through on-page optimization, link building, and technical SEO strategies.",
+      expertise: ["On-Page SEO", "Off-Page SEO", "Technical SEO", "Keyword Research", "Link Building"],
+      experience: "4 Years",
+      projects: 5,
       color: "#0F172A"
     },
     {
       id: 4,
-      name: "Maria Rodriguez",
-      position: "Head of Development",
-      bio: "Full-stack developer passionate about clean code and performance",
-      expertise: ["React", "Node.js", "Cloud"],
-      experience: "7 Years",
-      projects: 110,
+      name: "Syeda Qandeel Naqvi",
+      position: "Social Media Marketing",
+      bio: "Grows brand presence and drives conversions through paid campaigns, content strategy, and social media management.",
+      expertise: ["Meta Ads", "Google Ads", "Content Strategy", "Campaign Management", "Analytics & Reporting"],
+      experience: "4 Years",
+      projects: 10,
       color: "#3B82F6"
     },
     {
       id: 5,
-      name: "James Wilson",
-      position: "Marketing Director",
-      bio: "Data-driven marketer with expertise in growth strategies",
-      expertise: ["SEO", "Analytics", "Growth"],
-      experience: "6 Years",
-      projects: 85,
+      name: "Iqra Nawaz",
+      position: "Graphic Designer",
+      bio: "Creates compelling visual identities, marketing materials, and digital graphics that communicate brand stories effectively.",
+      expertise: ["Brand Identity", "Adobe Photoshop", "Illustrator", "Social Media Graphics", "UI Design"],
+      experience: "3 Years",
+      projects: 5,
       color: "#F59E0B"
     },
     {
       id: 6,
-      name: "Lisa Taylor",
-      position: "Project Manager",
-      bio: "Agile expert ensuring projects are delivered on time and budget",
-      expertise: ["Agile", "Scrum", "Delivery"],
-      experience: "5 Years",
-      projects: 70,
+      name: "Umer",
+      position: "Video Editor",
+      bio: "Crafts engaging video content with precise editing, motion graphics, and storytelling for brands and social media.",
+      expertise: ["Premiere Pro", "After Effects", "Motion Graphics", "Color Grading", "Social Media Video"],
+      experience: "11 Years",
+      projects: 10,
       color: "#0F172A"
     },
   ];
@@ -276,8 +276,8 @@ export default function AboutPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-2xl mx-auto mt-12">
               {[
                 { value: "5+", label: "Years Experience", icon: Clock, color: "#3B82F6" },
-                { value: "10+", label: "Team Members", icon: TeamIcon, color: "#F59E0B" },
-                { value: "20+", label: "Projects", icon: Trophy, color: "#0F172A" },
+                { value: "6+", label: "Team Members", icon: TeamIcon, color: "#F59E0B" },
+                { value: "50+", label: "Projects", icon: Trophy, color: "#0F172A" },
                 { value: "95%", label: "Satisfaction", icon: Heart, color: "#3B82F6" },
               ].map((stat, idx) => {
                 const Icon = stat.icon;

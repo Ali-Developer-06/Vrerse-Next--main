@@ -215,7 +215,7 @@ export default function ServicesPage() {
                 { value: "12+", label: "Services", icon: Layers, color: "#3B82F6" },
                 { value: "95%", label: "Satisfaction", icon: Star, color: "#F59E0B" },
                 { value: "24/7", label: "Support", icon: Headphones, color: "#0F172A" },
-                { value: "10+", label: "Experts", icon: Award, color: "#3B82F6" },
+                { value: "6+", label: "Experts", icon: Award, color: "#3B82F6" },
               ].map((stat, idx) => {
                 const Icon = stat.icon;
                 return (
@@ -518,22 +518,6 @@ export default function ServicesPage() {
                         </div>
                       ))}
                     </div>
-                  </div>
-                </div>
-
-                {/* CTA Buttons */}
-                <div className="mt-12 pt-8 border-t border-gray-200">
-                  <div className="flex flex-col sm:flex-row gap-4">
-                    <button className="flex-1 px-8 py-4 bg-[#0F172A] text-white font-semibold rounded-xl hover:bg-[#334155] transition-colors flex items-center justify-center group">
-                      <MessageSquare className="mr-3" size={20} />
-                      Discuss Project
-                      <ArrowRight className="ml-3 group-hover:translate-x-1 transition-transform" />
-                    </button>
-                    
-                    <button className="flex-1 px-8 py-4 bg-white text-[#0F172A] font-semibold rounded-xl border-2 border-gray-200 hover:border-[#0F172A] transition-colors flex items-center justify-center">
-                      <Calendar className="mr-3" size={20} />
-                      Schedule Call
-                    </button>
                   </div>
                 </div>
               </div>

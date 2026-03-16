@@ -50,6 +50,18 @@ export const metadata = {
       'en-US': '/en-US',
     },
   },
+  icons: {
+    icon: [
+      { url: "/favicon.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/favicon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+    shortcut: "/favicon.png",
+  },
   openGraph: {
     title: "Versenext - Digital Agency | Web Development & Digital Marketing",
     description: "Transform your digital presence with Versenext's comprehensive web development, SEO, and digital marketing services.",
@@ -111,13 +123,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable} scroll-smooth`}>
       <head>
-        {/* Favicon */}
-        <link rel="icon" href="/favicon.png" sizes="any" />
-        <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
+        <link rel="icon" href="/favicon.png" type="image/png" sizes="16x16" />
+        <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
+        <link rel="icon" href="/favicon-512.png" type="image/png" sizes="512x512" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
         <link rel="manifest" href="/manifest.json" />
-        
-        {/* Preload critical assets */}
         <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         
         {/* Structured Data / Schema.org */}
@@ -130,7 +141,7 @@ export default function RootLayout({ children }) {
               "name": "Versenext",
               "alternateName": "Versenext Digital Agency",
               "url": "https://versenext.com",
-              "logo": "https://versenext.com/logo.png",
+              "logo": "https://versenext.com/favicon-192.png",
               "contactPoint": {
                 "@type": "ContactPoint",
                 "contactType": "customer service",
@@ -230,7 +241,7 @@ export default function RootLayout({ children }) {
         </main>
         <Footer />
         
-        {/* Structured Data for Breadcrumb */}
+        {/* Breadcrumb Schema */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -282,13 +293,11 @@ export default function RootLayout({ children }) {
               gtag('js', new Date());
               gtag('config', 'G-XXXXXXXXXX');
               
-              // Performance monitoring
               if ('performance' in window) {
                 window.addEventListener('load', function() {
                   setTimeout(function() {
                     const timing = performance.timing;
                     const pageLoadTime = timing.loadEventEnd - timing.navigationStart;
-                    const domReadyTime = timing.domContentLoadedEventEnd - timing.navigationStart;
                     
                     if (typeof gtag !== 'undefined') {
                       gtag('event', 'timing_complete', {

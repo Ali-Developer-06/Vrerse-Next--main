@@ -398,30 +398,33 @@ const FeaturedProjects = () => {
   const projects = [
     {
       id: 1,
-      title: "Enterprise SaaS Platform",
-      category: "Web Application",
-      description: "A scalable SaaS solution with real-time analytics, user management, and advanced reporting features built for enterprise clients.",
-      tech: ["Next.js 14", "TypeScript", "Tailwind", "Prisma", "PostgreSQL"],
-      stats: ["+300% Growth", "99.9% Uptime", "5s Load Time"],
-      color: "#3B82F6"
+      title: "Construction Adjudicator ",
+      category: "Construction Dispute Resolution",
+      description: "Professional adjudication services for construction disputes. Fast, fair, and legally sound resolutions to keep your projects on track.",
+      tech: ["Next.js", "Laravel", "MySQL", "Open Graph"],
+      features: ["Legal Consultation", "Adjudication Services", "Blog", "4-Step Resolution Process", "Legal Consultation", "Free Initial Consultation"],
+      color: "#3B82F6",
+      link: "https://construction-mu-nine.vercel.app/"
     },
     {
       id: 2,
-      title: "E-commerce Ecosystem",
-      category: "E-commerce",
-      description: "Complete e-commerce solution with inventory management, AI recommendations, and seamless payment integration.",
-      tech: ["React", "Node.js", "MongoDB", "Stripe", "Redis"],
-      stats: ["$2M+ Revenue", "50K+ Users", "4.8 Rating"],
-      color: "#F59E0B"
+      title: "XPACT – Financial Clarity",
+      category: "Financial Services",
+      description: "XPACT delivers professional financial management with cutting-edge technology. Experience clarity, compliance, and confidence in every business decision.",
+      tech: ["React js", "Tailwind CSS", "Framer Motion", "Lucide"],
+      features: ["Growth Analytics", "Secure & Compliant", "24/7 Support", "Client Porta", "Bookkeeping & Managed Finance"],
+      color: "#F59E0B",
+      link: "https://expact.netlify.app/"
     },
     {
       id: 3,
-      title: "AI-Powered Analytics",
-      category: "Data Platform",
-      description: "Advanced analytics platform with machine learning capabilities for predictive analysis and business intelligence.",
-      tech: ["Python", "FastAPI", "React", "TensorFlow", "D3.js"],
-      stats: ["90% Accuracy", "10M+ Records", "Real-time"],
-      color: "#0F172A"
+      title: "Relospot",
+      category: "Real Estate",
+      description: "Relospot is a dual-purpose platform for property rentals (houses, apartments) & job listings, helping users find both accommodation & employment opportunities in one place.",
+      tech: ["React js", "Tailwind CSS", "Shopify", "PostgreSQL"],
+      features: ["Property Listing", "Job Portal", "Real Estate", "Careers"],
+      color: "#0F172A",
+      link: "https://yourcasestudy1.com"
     },
   ];
 
@@ -521,30 +524,37 @@ const FeaturedProjects = () => {
                       </div>
                     </div>
 
-                    {/* Stats */}
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
-                      {projects[activeIndex].stats.map((stat, idx) => (
-                        <motion.div
-                          key={idx}
-                          initial={{ opacity: 0, y: 20 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          transition={{ delay: 0.2 + idx * 0.1 }}
-                          className="text-center p-4 bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-all"
-                        >
-                          <div className="text-2xl font-bold text-[#0F172A] mb-1">{stat}</div>
-                          <div className="text-xs text-[#64748B] uppercase tracking-wider">Performance</div>
-                        </motion.div>
-                      ))}
+                    {/* Key Features */}
+                    <div className="mb-10">
+                      <h4 className="text-sm font-semibold text-[#0F172A] mb-4 uppercase tracking-wider">Key Features</h4>
+                      <div className="flex flex-wrap gap-3">
+                        {projects[activeIndex].features.map((tech, idx) => (
+                          <motion.span
+                            key={idx}
+                            initial={{ opacity: 0, scale: 0.8 }}
+                            animate={{ opacity: 1, scale: 1 }}
+                            transition={{ delay: 0.1 * idx }}
+                            className="px-4 py-2 rounded-lg bg-white border border-gray-200 text-[#334155] text-sm font-medium shadow-sm hover:shadow-md transition-shadow"
+                          >
+                            {tech}
+                          </motion.span>
+                        ))}
+                      </div>
                     </div>
 
-                    <motion.button
-                      whileHover={{ scale: 1.05 }}
-                      whileTap={{ scale: 0.95 }}
-                      className="inline-flex items-center px-6 py-3 bg-[#0F172A] text-white font-semibold rounded-lg hover:bg-[#334155] transition-colors group"
+                    <a href={projects[activeIndex].link}
+                      target="_blank"
+                      rel="noopener noreferrer"
                     >
-                      View Case Study
-                      <ExternalLink className="ml-2 group-hover:translate-x-1 transition-transform" />
-                    </motion.button>
+                      <motion.button
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                        className="inline-flex items-center px-6 py-3 bg-[#0F172A] text-white font-semibold rounded-lg hover:bg-[#334155] transition-colors group"
+                      >
+                        View Case Study
+                        <ExternalLink className="ml-2 group-hover:translate-x-1 transition-transform" />
+                      </motion.button>
+                    </a>
                   </div>
 
                   {/* Right Visual */}

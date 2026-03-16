@@ -9,6 +9,7 @@ import {
   Sparkles
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -86,7 +87,8 @@ const Footer = () => {
                     </div>
                     <div>
                       <div className="font-medium">Email Us</div>
-                      <div className="text-sm">contact@versenext.com</div>
+                      <div className="text-sm">mail@versenext.com</div>
+                      <div className="text-sm">versenextoffical@gmail.com</div>
                     </div>
                   </a>
                   
@@ -99,7 +101,8 @@ const Footer = () => {
                     </div>
                     <div>
                       <div className="font-medium">Whatsapp Us</div>
-                      <div className="text-sm">+92 348 4918543</div>
+                      <div className="text-sm">+92 317 0142101</div>
+                      <div className="text-sm">+92 321 1417347</div>
                     </div>
                   </a>
                 </div>
@@ -113,7 +116,7 @@ const Footer = () => {
                     <MapPin size={20} />
                   </div>
                   <div>
-                    <div className="text-sm">Faisalabad, Pakistan</div>
+                    <div className="text-sm">Lahore, Pakistan</div>
                     <div className="text-xs mt-2">Global digital services</div>
                   </div>
                 </div>
@@ -136,16 +139,17 @@ const Footer = () => {
               <div className="text-gray-400 text-sm">Follow us:</div>
               <div className="flex gap-4">
                 {[
-                  { icon: Linkedin, label: "LinkedIn", color: "#0077B5" },
-                  { icon: Twitter, label: "Twitter", color: "#1DA1F2" },
-                  { icon: Instagram, label: "Instagram", color: "#E4405F" },
-                  { icon: Facebook, label: "Facebook", color: "#1877F2" },
+                  { icon: Linkedin, label: "LinkedIn", color: "#0077B5", href: "https://www.linkedin.com/company/verse-next" },
+                  { icon: FaXTwitter, label: "Twitter", color: "#000000" },
+                  { icon: Instagram, label: "Instagram", color: "#E4405F", href: "https://www.instagram.com/versenextoffical" },
+                  { icon: Facebook, label: "Facebook", color: "#1877F2", href: "https://web.facebook.com/profile.php?id=61582336956912" },
                 ].map((social, idx) => {
                   const Icon = social.icon;
                   return (
                     <a
                       key={idx}
-                      href="#"
+                      target="_blank"
+                      href={social.href}
                       className="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center hover:scale-110 transition-all group"
                       aria-label={social.label}
                       style={{ '--social-color': social.color }}
@@ -162,12 +166,6 @@ const Footer = () => {
 
             {/* Quick Actions */}
             <div className="flex items-center gap-6">
-              <Link 
-                href="/contact" 
-                className="text-sm text-gray-400 hover:text-white transition-colors"
-              >
-                Schedule a Call
-              </Link>
               <div className="w-1 h-1 rounded-full bg-gray-600" />
               <Link 
                 href="/portfolio" 

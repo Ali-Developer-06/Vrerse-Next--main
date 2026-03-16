@@ -29,6 +29,7 @@ import {
   ChevronRight,
   X
 } from "lucide-react";
+import Image from "next/image";
 import CustomCursor from "@/Components/CustomCursor";
 
 // ========== PORTFOLIO PAGE ==========
@@ -50,165 +51,120 @@ export default function PortfolioPage() {
   const projects = [
     {
       id: 1,
-      title: "Fintech Analytics Dashboard",
-      category: "web",
-      client: "FinCorp Solutions",
-      description: "A comprehensive financial analytics platform with real-time data visualization and predictive insights for enterprise clients.",
-      technologies: ["Next.js", "TypeScript", "D3.js", "Tailwind", "PostgreSQL"],
-      results: ["+45% User Engagement", "2.5x Faster Insights", "99.9% Uptime"],
-      year: "2023",
-      duration: "4 Months",
-      team: "8 Members",
-      liveUrl: "#",
-      githubUrl: "#",
+      title: "Construction Adjudicator ",
+      category: "Construction Dispute Resolution",
+      description: "Professional adjudication services for construction disputes. Fast, fair, and legally sound resolutions to keep your projects on track.",
+      technologies: ["Next.js", "Laravel", "MySQL", "Open Graph"],
+      features: ["Legal Consultation", "Adjudication Services", "Blog", "4-Step Resolution Process", "Legal Consultation", "Free Initial Consultation"],
+      year: "2025",
+      duration: "1 Months",
+      team: "2 Members",
+      liveUrl: "https://construction-mu-nine.vercel.app/",
+      githubUrl: "https://github.com/Ali-Developer-06/construction",
       color: "#3B82F6",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop",
-      challenges: ["Real-time data processing", "Complex visualization", "Security compliance"],
-      solutions: ["Built custom data pipelines", "Implemented interactive charts", "Added multi-layer security"]
+      image: "cons.png",
+      challenges: [
+          "Building a structured adjudicator nomination workflow",
+          "Ensuring legal compliance and FCA-standard content accuracy",
+          "Creating a clear case submission and tracking process"
+        ],
+        solutions: [
+          "Designed a step-by-step nomination form with automated routing",
+          "Collaborated with legal experts to validate all content and processes",
+          "Built a transparent 4-step resolution flow with status tracking"
+        ]
     },
     {
       id: 2,
-      title: "E-commerce Luxury Store",
-      category: "ecommerce",
-      client: "Luxury Brands Inc",
-      description: "High-end e-commerce platform with AR product previews, personalized recommendations, and seamless checkout experience.",
-      technologies: ["React", "Node.js", "MongoDB", "Stripe", "Redis"],
-      results: ["+300% Sales", "4.8 Star Rating", "2M+ Revenue"],
-      year: "2023",
-      duration: "6 Months",
-      team: "12 Members",
-      liveUrl: "#",
-      githubUrl: "#",
+      title: "XPACT – Financial Clarity",
+      category: "Financial Services",
+      description: "XPACT delivers professional financial management with cutting-edge technology. Experience clarity, compliance, and confidence in every business decision.",
+      technologies: ["React js", "Tailwind CSS", "Framer Motion", "Lucide"],
+      features: ["Growth Analytics", "Secure & Compliant", "24/7 Support", "Client Porta", "Bookkeeping & Managed Finance"],
+      year: "2025",
+      duration: "1 Months",
+      team: "2 Members",
+      liveUrl: "https://expact.netlify.app/",
+      githubUrl: "https://github.com/Ali-Developer-06/xpact",
       color: "#F59E0B",
-      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&auto=format&fit=crop",
-      challenges: ["High traffic handling", "Payment security", "Inventory management"],
-      solutions: ["Scalable architecture", "PCI compliance", "Real-time sync"]
+      image: "xpect.png",
+      challenges: [
+          "Presenting complex financial services in a simple, trustworthy UI",
+          "Building client confidence through design and compliance messaging",
+          "Ensuring fast performance with rich animations and motion effects"
+        ],
+        solutions: [
+          "Used clean layout with clear service breakdowns and trust signals",
+          "Highlighted FCA regulation, certifications, and client testimonials",
+          "Optimized Framer Motion animations for smooth, lightweight rendering"
+        ]
     },
     {
       id: 3,
-      title: "Healthcare Mobile App",
-      category: "mobile",
-      client: "HealthFirst Medical",
-      description: "Telemedicine platform connecting patients with doctors through video consultations, prescription management, and health tracking.",
-      technologies: ["React Native", "Firebase", "WebRTC", "AWS", "GraphQL"],
-      results: ["50K+ Downloads", "4.9 App Store", "95% Satisfaction"],
-      year: "2023",
-      duration: "5 Months",
-      team: "10 Members",
-      liveUrl: "#",
-      githubUrl: "#",
+      title: "Relospot",
+      category: "Real Estate",
+      description: "Relospot is a dual-purpose platform for property rentals (houses, apartments) & job listings, helping users find both accommodation & employment opportunities in one place.",
+      technologies: ["React js", "Tailwind CSS", "Shopify", "PostgreSQL"],
+      features: ["Property Listing", "Job Portal", "Real Estate", "Careers"],
+      year: "2024",
+      duration: "1 Months",
+      team: "2 Members",
+      liveUrl: "https://relospot.netlify.app/",
+      githubUrl: "https://github.com/Ali-Developer-06/relospot",
       color: "#0F172A",
-      image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&auto=format&fit=crop",
+      image: "relospot.png",
       challenges: ["HIPAA compliance", "Real-time video", "Cross-platform"],
       solutions: ["End-to-end encryption", "Optimized streaming", "Unified codebase"]
     },
     {
       id: 4,
-      title: "SaaS Project Management",
-      category: "web",
-      client: "TeamFlow Tech",
-      description: "Collaborative project management tool with AI-powered task allocation, time tracking, and resource management.",
-      technologies: ["Vue.js", "Python", "PostgreSQL", "Django", "Docker"],
-      results: ["+200% Productivity", "10K+ Users", "40% Time Saved"],
-      year: "2022",
-      duration: "8 Months",
-      team: "15 Members",
-      liveUrl: "#",
-      githubUrl: "#",
-      color: "#3B82F6",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop",
-      challenges: ["Complex workflows", "Team collaboration", "Data synchronization"],
-      solutions: ["Intuitive UI", "Real-time updates", "Conflict resolution"]
+      title: "ChefHome",
+      category: "Food & Restaurant",
+      description: "A modern food platform connecting home chefs and food lovers. Browse home-cooked meals, place orders, and enjoy authentic homemade food delivered to your door.",
+      technologies: ["Next.js", "Tailwind CSS", "React", "Bun"],
+      features: ["Chef Profiles", "Menu Listings", "Order Tracking", "Ratings & Reviews", "Home Delivery"],
+      year: "2025",
+      duration: "1 Month",
+      team: "2 Members",
+      liveUrl: "https://chefhome-r68u.vercel.app/",
+      githubUrl: "https://github.com/Ali-Developer-06/chefhome",
+      color: "#F59E0B",
+      image: "chef.png",
+      challenges: [
+        "Connecting home chefs with local customers seamlessly",
+        "Building a reliable order and delivery tracking system",
+        "Ensuring food quality trust between chefs and buyers"
+      ],
+      solutions: [
+        "Designed an intuitive chef profile and menu listing system",
+        "Implemented real-time order status updates for customers",
+        "Added rating and review system to build community trust"
+      ]
     },
     {
       id: 5,
-      title: "Real Estate Platform",
-      category: "web",
-      client: "Prime Properties",
-      description: "Interactive real estate marketplace with 3D property tours, mortgage calculator, and agent matching system.",
-      technologies: ["Next.js", "Three.js", "Mapbox", "NestJS", "MongoDB"],
-      results: ["+80% Lead Conversion", "3D View Engagement", "25% Faster Sales"],
-      year: "2022",
-      duration: "7 Months",
-      team: "14 Members",
-      liveUrl: "#",
-      githubUrl: "#",
-      color: "#F59E0B",
-      image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&auto=format&fit=crop",
-      challenges: ["3D rendering", "Location services", "Lead management"],
-      solutions: ["WebGL optimization", "Geospatial queries", "CRM integration"]
-    },
-    {
-      id: 6,
-      title: "Fitness Tracking App",
-      category: "mobile",
-      client: "FitLife",
-      description: "Comprehensive fitness app with workout plans, nutrition tracking, progress analytics, and social features.",
-      technologies: ["Flutter", "Node.js", "MongoDB", "Firebase", "TensorFlow"],
-      results: ["100K+ Active Users", "4.7 Rating", "30% Retention"],
-      year: "2022",
-      duration: "6 Months",
-      team: "11 Members",
-      liveUrl: "#",
-      githubUrl: "#",
-      color: "#0F172A",
-      image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&auto=format&fit=crop",
-      challenges: ["Wearable integration", "Personalization", "Social features"],
-      solutions: ["Bluetooth SDK", "AI recommendations", "Community building"]
-    },
-    {
-      id: 7,
-      title: "Educational Platform",
-      category: "web",
-      client: "EduTech Solutions",
-      description: "Online learning platform with interactive courses, progress tracking, and certification system for professional development.",
-      technologies: ["React", "Django", "PostgreSQL", "WebSocket", "AWS"],
-      results: ["500+ Courses", "95% Completion", "Industry Recognition"],
-      year: "2021",
-      duration: "9 Months",
-      team: "18 Members",
-      liveUrl: "#",
-      githubUrl: "#",
+      title: "GoalPulse",
+      category: "Sports & Entertainment",
+      description: "A real-time football score tracking platform with live match updates, team stats, and registration system for football fans.",
+      technologies: ["HTML", "CSS", "JavaScript"],
+      features: ["Live Match Scores", "Match Details", "Team Stats", "User Registration", "Responsive Design"],
+      year: "2024",
+      duration: "2 Months",
+      team: "1 Member",
+      liveUrl: "https://ali-developer-06.github.io/goalPulse/",
+      githubUrl: "https://github.com/Ali-Developer-06/goalPulse",
       color: "#3B82F6",
-      image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=800&auto=format&fit=crop",
-      challenges: ["Content delivery", "User engagement", "Certification"],
-      solutions: ["CDN optimization", "Gamification", "Blockchain verification"]
-    },
-    {
-      id: 8,
-      title: "Food Delivery Service",
-      category: "mobile",
-      client: "QuickBite",
-      description: "Food delivery app with real-time order tracking, restaurant management, and intelligent delivery routing.",
-      technologies: ["React Native", "Express.js", "MongoDB", "Socket.io", "Google Maps"],
-      results: ["+150% Orders", "20min Avg Delivery", "4.8 Customer Rating"],
-      year: "2021",
-      duration: "5 Months",
-      team: "13 Members",
-      liveUrl: "#",
-      githubUrl: "#",
-      color: "#F59E0B",
-      image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=800&auto=format&fit=crop",
-      challenges: ["Real-time tracking", "Multi-vendor", "Delivery optimization"],
-      solutions: ["Live location", "Vendor portal", "Route algorithms"]
-    },
-    {
-      id: 9,
-      title: "Travel Booking Platform",
-      category: "web",
-      client: "Wanderlust Travel",
-      description: "All-in-one travel booking platform with flight, hotel, and activity reservations with personalized recommendations.",
-      technologies: ["Angular", "Spring Boot", "MySQL", "Redis", "Elasticsearch"],
-      results: ["+120% Bookings", "Global Reach", "Award Winning"],
-      year: "2021",
-      duration: "10 Months",
-      team: "20 Members",
-      liveUrl: "#",
-      githubUrl: "#",
-      color: "#0F172A",
-      image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&auto=format&fit=crop",
-      challenges: ["Multi-provider integration", "Dynamic pricing", "Global payments"],
-      solutions: ["API aggregation", "Price engine", "Multi-currency"]
+      image: "goal.png",
+      challenges: [
+        "Displaying real-time match data in a clean, readable format",
+        "Building a smooth user registration and login flow",
+        "Making the interface responsive across all screen sizes"
+      ],
+      solutions: [
+        "Designed dynamic match cards with live score updates using JavaScript",
+        "Created a dedicated registration page with form validation",
+        "Used flexible CSS layouts to ensure full mobile responsiveness"
+      ]
     },
   ];
 
@@ -265,8 +221,8 @@ export default function PortfolioPage() {
               {[
                 { value: projects.length, label: "Projects", icon: Target, color: "#3B82F6" },
                 { value: "98%", label: "Success Rate", icon: Star, color: "#F59E0B" },
-                { value: "50+", label: "Happy Clients", icon: Users, color: "#0F172A" },
-                { value: "3M+", label: "Users Impacted", icon: TrendingUp, color: "#3B82F6" },
+                { value: "10+", label: "Happy Clients", icon: Users, color: "#0F172A" },
+                { value: "1M+", label: "Users Impacted", icon: TrendingUp, color: "#3B82F6" },
               ].map((stat, idx) => {
                 const Icon = stat.icon;
                 return (
@@ -380,13 +336,6 @@ export default function PortfolioPage() {
                               <span>{project.duration}</span>
                             </div>
                           </div>
-                          
-                          <div className="px-3 py-1 rounded-lg text-sm font-medium" style={{ 
-                            backgroundColor: `${project.color}10`,
-                            color: project.color
-                          }}>
-                            {project.client}
-                          </div>
                         </div>
 
                         <p className="text-[#64748B] mb-6 line-clamp-2">
@@ -410,14 +359,14 @@ export default function PortfolioPage() {
                           )}
                         </div>
 
-                        {/* Results */}
+                        {/* Features */}
                         <div className="pt-6 border-t border-gray-100">
                           <div className="flex items-center justify-between">
                             <div className="space-y-2">
-                              {project.results.slice(0, 2).map((result, idx) => (
+                              {project.features.slice(0, 2).map((feature, idx) => (
                                 <div key={idx} className="flex items-center text-sm">
                                   <div className="w-1.5 h-1.5 rounded-full mr-2" style={{ backgroundColor: project.color }} />
-                                  <span className="text-[#64748B]">{result}</span>
+                                  <span className="text-[#64748B]">{feature}</span>
                                 </div>
                               ))}
                             </div>
@@ -555,13 +504,13 @@ export default function PortfolioPage() {
                     </div>
                   </div>
 
-                  {/* Results */}
+                  {/* Features */}
                   <div>
                     <h4 className="text-2xl font-bold text-[#0F172A] mb-6 pb-3 border-b border-gray-200">
                       Key Results
                     </h4>
                     <div className="space-y-4">
-                      {selectedProject.results.map((result, idx) => (
+                      {selectedProject.features.map((result, idx) => (
                         <div key={idx} className="flex items-center">
                           <div className="w-2 h-2 rounded-full mr-3" style={{ backgroundColor: selectedProject.color }} />
                           <span className="text-[#64748B]">{result}</span>
@@ -611,21 +560,25 @@ export default function PortfolioPage() {
                 {/* CTA Buttons */}
                 <div className="pt-8 border-t border-gray-200">
                   <div className="flex flex-col sm:flex-row gap-4">
-                    <button className="flex-1 px-8 py-4 bg-[#0F172A] text-white font-semibold rounded-xl hover:bg-[#334155] transition-colors flex items-center justify-center group">
+
+                      <a href={selectedProject.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 px-8 py-4 bg-[#0F172A] text-white font-semibold rounded-xl hover:bg-[#334155] transition-colors flex items-center justify-center group"
+                    >
                       <ExternalLink className="mr-3" size={20} />
                       View Live Project
                       <ArrowUpRight className="ml-3 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                    </button>
-                    
-                    <button className="flex-1 px-8 py-4 bg-white text-[#0F172A] font-semibold rounded-xl border-2 border-gray-200 hover:border-[#0F172A] transition-colors flex items-center justify-center">
+                    </a>
+
+                      <a href={selectedProject.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 px-8 py-4 bg-white text-[#0F172A] font-semibold rounded-xl border-2 border-gray-200 hover:border-[#0F172A] transition-colors flex items-center justify-center"
+                    >
                       <Github className="mr-3" size={20} />
                       View Code
-                    </button>
-                    
-                    <button className="flex-1 px-8 py-4 bg-white text-[#0F172A] font-semibold rounded-xl border-2 border-gray-200 hover:border-[#0F172A] transition-colors flex items-center justify-center">
-                      <MessageSquare className="mr-3" size={20} />
-                      Similar Project
-                    </button>
+                    </a>
                   </div>
                 </div>
               </div>
